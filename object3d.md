@@ -19,10 +19,11 @@ mounted() {
     if (!this.mesh && !this.loading) this.initMesh()
 },
 ```
+
+## render example:
+
+
 It depend on the vue component setup.
-
-
-
 
 ```
 function initMesh(iMesh){
